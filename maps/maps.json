@@ -106,6 +106,12 @@
       "location_size": 10,
       "location_border_thickness": 3,
       "img": "images/Cooksanity.png"
-    }
+    },
+    {
+        "name": "Crafting",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/Crafting.png"
+      }
 
   ]

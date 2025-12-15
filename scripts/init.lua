@@ -31,6 +31,7 @@ Tracker:AddLocations("locations/Arcades.json")
 Tracker:AddLocations("locations/Cooksanity.json")
 Tracker:AddLocations("locations/Skills_Masteries.json")
 Tracker:AddLocations("locations/Booksanity.json")
+Tracker:AddLocations("locations/Craftsanity.json")
 
 Tracker:AddLayouts("layouts/item_grids.json")
 Tracker:AddLayouts("layouts/tool_grid.json")
@@ -41,7 +42,8 @@ Tracker:AddLayouts("layouts/layouts.json")
 Tracker:AddMaps("maps/maps.json")
 
 --Tracker:AddLayouts("layouts/tracker_island.json")
---Tracker:AddLayouts("layouts/tracker.json")
+
+-- Tracker:AddLayouts("layouts/tracker.json")
 Tracker:AddLayouts("layouts/seeds.json")
 Tracker:AddLayouts("layouts/broadcast.json")
 
