@@ -1,0 +1,699 @@
+[
+    {
+        "name": "Craftsanity",
+        "chest_unopened_img": "images/QuestNew.png",
+        "chest_opened_img": "images/QuestDone.png",
+        "children": [
+            {
+                "name": "Cherry Bomb",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1507, "y": 158}]
+            },
+            {
+                "name": "Bomb",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1557, "y": 144}]
+            },
+            {
+                "name": "Mega Bomb",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1088, "y": 197}]
+            },
+            {
+                "name": "Gate",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 340, "y": 262}]
+            },
+            {
+                "name": "Wood Fence",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 26, "y": 267}]
+            },
+            {
+                "name": "Stone Fence",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 74, "y": 267}]
+            },
+            {
+                "name": "Iron Fence",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 130, "y": 267}]
+            },
+            {
+                "name": "Hardwood Fence",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 182, "y": 267}]
+            },
+            {
+                "name": "Sprinkler",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1347, "y": 40}]
+            },
+            {
+                "name": "Quality Sprinkler",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1401, "y": 40}]
+            },
+            {
+                "name": "Iridium Sprinkler",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1453, "y": 40}]
+            },
+            {
+                "name": "Bee House",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 234, "y": 343}]
+            },
+            {
+                "name": "Cask",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 339, "y": 346}]
+            },
+            {
+                "name": "Cheese Press",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 868, "y": 70}]
+            },
+            {
+                "name": "Keg",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 285, "y": 342}]
+            },
+            {
+                "name": "Loom",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1029, "y": 81}]
+            },
+            {
+                "name": "Mayonnaise Machine",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 922, "y": 69}]
+            },
+            {
+                "name": "Oil Maker",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 557, "y": 186}]
+            },
+            {
+                "name": "Preserves Jar",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 870, "y": 181}]
+            },
+            {
+                "name": "Basic Fertilizer",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1404, "y": 90}]
+            },
+            {
+                "name": "Tree Fertilizer",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1456, "y": 146}]
+            },
+            {
+                "name": "Quality Fertilizer",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1089, "y": 146}]
+            },
+            {
+                "name": "Deluxe Fertilizer",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1402, "y": 146}]
+            },
+            {
+                "name": "Speed-Gro",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1248, "y": 146}]
+            },
+            {
+                "name": "Deluxe Speed-Gro",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1300, "y": 146}]
+            },
+            {
+                "name": "Basic Retaining Soil",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1144, "y": 146}]
+            },
+            {
+                "name": "Quality Retaining Soil",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 1195, "y": 146}]
+            },
+            {
+                "name": "Spring Seeds",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Summer Seeds",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Fall Seeds",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Winter Seeds",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Ancient Seeds",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Grass Starter",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Tea Sapling",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Fiber Seeds",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wood Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Rustic Plank Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Straw Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Weathered Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Crystal Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stone Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stone Walkway Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Brick Floor",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wood Path",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Gravel Path",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Cobblestone Path",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stepping Stone Path",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Crystal Path",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Spinner",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Trap Bobber",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Cork Bobber",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Quality Bobber",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Treasure Hunter",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Dressed Spinner",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Barbed Hook",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Magnet",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Bait",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wild Bait",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Crab Pot",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Sturdy Ring",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Warrior Ring",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Ring of Yoba",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Glowstone Ring",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Iridium Band",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wedding Ring",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Field Snack",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Bug Steak",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Life Elixir",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Oil of Garlic",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Monster Musk",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Warp Totem",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Warp Totem",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Warp Totem",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Warp Totem",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Rain Totem",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Torch",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Campfire",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wooden Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stone Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Gold Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Carved Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stump Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Barrel Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Skull Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Marble Brazier",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wood Lamp-post",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Iron Lamp-post",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Jack-O-Lantern",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Bone Mill",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Charcoal Kiln",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Crystalarium",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Furnace",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Geode Crusher",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Lightning Rod",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Recycling Machine",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Seed Maker",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Slime Egg-Press",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Slime Incubator",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Tapper",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Worm Bin",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Tub o' Flowers",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wicked Statue",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Flute Block",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Drum Block",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Chest",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stone Chest",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Wood Sign",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Stone Sign",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Dark Sign",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Garden Pot",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Scarecrow",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Deluxe Scarecrow",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Staircase",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Explosive Ammo",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Transmute (Fe)",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Transmute (Au)",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Mini-Jukebox",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Mini-Obelisk",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Farm Computer",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Cookout Kit",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Fish Smoker",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Dehydrator",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Mystic Tree Seed",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Sonar Bobber",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Challenge Bait",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Treasure Totem",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Heavy Furnace",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Deluxe Worm Bin",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Mushroom Log",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Big Chest",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Big Stone Chest",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Text Sign",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Tent Kit",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Statue Of The Dwarf King",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Statue Of Blessings",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Anvil",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Deluxe Bait",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            },
+            {
+                "name": "Bait Maker",
+                "sections": [{"item_count": 1}],
+                "map_locations": [{"map": "Crafting", "x": 0, "y": 0}]
+            }
+        ]
+    }
+]
